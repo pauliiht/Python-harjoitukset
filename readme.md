@@ -72,3 +72,5 @@ Ekat tehtävät sain ihmeen kaupalla tehtyä. 3 ei ihan mennyt maaliin, jäin ju
 Tietorakennetehtävät ei menneet sen paremmin, eka vielä oli helppo, mutta muut ei ihan vaiheeseen.
 Jään aina jumiin johonkin enkä pääse siitä yli vaikka testaan kaikki mahdolliset vaihtoehdot.
 Jatketaan viikonloppuna tuoreilla aivoilla, nyt jäi niin monta ihan vaiheeseen
+
+## Uusi yritys kertautehtävien tekoon, lauantai ja vapaapäivä, katotaan saanko mitään aikaiseksi

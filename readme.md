@@ -74,3 +74,7 @@ Jään aina jumiin johonkin enkä pääse siitä yli vaikka testaan kaikki mahdo
 Jatketaan viikonloppuna tuoreilla aivoilla, nyt jäi niin monta ihan vaiheeseen
 
 ## Uusi yritys kertautehtävien tekoon, lauantai ja vapaapäivä, katotaan saanko mitään aikaiseksi
+
+## Sairastelu hieman aiheutti katkon opiskeluun, mutta kerrattu ihan perusjuttuja kymmeniä kertoja
+Ei minusta mitään ohjelmoijagurua tule, toivon että edes perusteet jäisi jollain tasolla päähän.
+Kyllä ahdistaa tentti kovasti, en usko että pääsen läpi. Riippuu toki tehtävistä, ja ymmärränkö tehtävät oikein. Siinä on ollut paljon tekemistä että ymmärtää oikeasti tehtävänannon eikä lähde tekemään jotain ihan muuta. Katsotaan miten tentissä käy. Ja jos ei mene läpi niin sitten kokeillaan uudestaan!
